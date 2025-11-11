@@ -32,10 +32,9 @@ Setiap pembelian berarti ikut mendukung pertumbuhan ekonomi pelaku usaha kecil.
 ---
 
 ## 🛠️ Tim Developer
-
-UI/UX : Muhammad Ariq Rasyid
-Front-end : Caroline Adi Cahya
-Back-end : Ikhsan Dwi Seto
+- UI/UX : **Muhammad Ariq Rasyid**
+- Front-end : **Caroline Adi Cahya**
+- Back-end : **Ikhsan Dwi Seto**
 
 ---
 
